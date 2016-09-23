@@ -1,16 +1,14 @@
 #AS-Backup
 
 Il programma è installato su chihiro
-Config attuale
-
-<add key="sourceFoldereDreams" value="\\192.168.148.201\bsp"/>
-    <add key="destinationFoldereDreams" value="\\192.168.148.201\bsp\AMDSPY"/>
-    <add key="filtereDreams" value="DGEN-*.txt"/>
-    <add key="prefixeDreams" value="EDREAMS"/>
-    <add key="sourceFolderOpodo" value="\\192.168.148.201\bsp\AMDSPY_OPODO"/>
-    <add key="destinationFolderOpodo" value="\\192.168.148.201\bsp\AMDSPY_OPODO\ASBackup"/>
-    <add key="filterOpodo" value="*.txt"/>
-    <add key="prefixOpodo" value="OPODO"/>
-    <add key="pathLogs" value="C:\OdigeoApp\AS-Backup\Logs"/>
-  </appSettings>
-</configuration>
+Configurazione attuale
+>
+sourceFoldereDreams: value="\\192.168.148.201\bsp"<br/>
+destinationFoldereDreams: value="\\192.168.148.201\bsp\AMDSPY"<br/>
+filtereDreams: value="DGEN-*.txt"<br/>
+prefixeDreams: value="EDREAMS"<br/>
+sourceFolderOpodo: value="\\192.168.148.201\bsp\AMDSPY_OPODO"<br/>
+destinationFolderOpodo: value="\\192.168.148.201\bsp\AMDSPY_OPODO\ASBackup"<br/>
+filterOpodo: value="*.txt"<br/>
+prefixOpodo: value="OPODO"<br/>
+pathLogs: value="C:\OdigeoApp\AS-Backup\Logs"<br/>
