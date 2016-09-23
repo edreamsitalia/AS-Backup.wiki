@@ -1,6 +1,6 @@
 #AS-Backup
 
-Il programma è installato su chihiro
+Il programma è installato su chihiro<br/>
 Configurazione attuale
 >
 sourceFoldereDreams: value="\\192.168.148.201\bsp"<br/>
