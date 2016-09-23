@@ -3,10 +3,7 @@
 Il programma è installato su chihiro
 Config attuale
 
-<?xml version="1.0"?>
-<configuration>    
-  <appSettings>
-    <add key="sourceFoldereDreams" value="\\192.168.148.201\bsp"/>
+<add key="sourceFoldereDreams" value="\\192.168.148.201\bsp"/>
     <add key="destinationFoldereDreams" value="\\192.168.148.201\bsp\AMDSPY"/>
     <add key="filtereDreams" value="DGEN-*.txt"/>
     <add key="prefixeDreams" value="EDREAMS"/>
